@@ -40,4 +40,5 @@ jobs:
           }
           if(process.env.GITHUB_ACTIONS==='true')await collect();
           JS
-# Incomplete EA originals are preserved separately; complete games continue importing.
+# Automatic completion checks: preserve EA originals for pending results and OT.
+# Scheduled collection remains enabled every quarter-hour during Swedish evenings.
