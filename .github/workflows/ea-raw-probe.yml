@@ -1,0 +1,24 @@
+name: EA raw API connectivity test
+on:
+  push:
+    branches: [codex/ea-raw-ot-probe-20261213]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Read public EA raw API with native Node fetch
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          const source='https://proclubs.ea.com/api/nhl/clubs/matches?matchType=gameType5&platform=common-gen5&clubIds=1679';
+          const r=await fetch(source,{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1'},redirect:'manual',signal:AbortSignal.timeout(20000)});
+          console.log(JSON.stringify({httpStatus:r.status,source}));
+          if(!r.ok)process.exit(1);
+          const data=await r.json();
+          if(!Array.isArray(data))throw Error('Unexpected EA format');
+          console.log(JSON.stringify({matches:data.map(m=>({id:m.matchId,clubs:Object.fromEntries(Object.entries(m.clubs||{}).map(([id,c])=>[id,{result:c.result,goals:c.goals}]))}))}));
+          JS
