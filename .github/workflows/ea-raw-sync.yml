@@ -1,5 +1,8 @@
 name: EA raw history and OT sync
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ea-raw-sync.yml']
   schedule:
     - cron: '7,22,37,52 18-23 * * *'
   workflow_dispatch:
