@@ -8,7 +8,7 @@ permissions:
   id-token: write
 concurrency:
   group: svensk-ehockey-ea-raw
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -26,12 +26,12 @@ jobs:
            async function auth(){if(token&&Date.now()<tokenUntil)return token;if(!authPromise)authPromise=(async()=>{if(!env.ACTIONS_ID_TOKEN_REQUEST_URL||!env.ACTIONS_ID_TOKEN_REQUEST_TOKEN)throw Error('GitHub OIDC is not configured');const u=new URL(env.ACTIONS_ID_TOKEN_REQUEST_URL);u.searchParams.set('audience','svensk-ehockey-ea-lab');const r=await fetcher(u,{headers:{Authorization:'Bearer '+env.ACTIONS_ID_TOKEN_REQUEST_TOKEN},signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('OIDC token unavailable');const d=await r.json();if(!d.value)throw Error('OIDC token missing');token=d.value;tokenUntil=Date.now()+180000;return token;})().finally(()=>authPromise=null);return authPromise;}
            async function call(op,body){const r=await fetcher(endpoint+'?op='+op,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+await auth(),'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(60000)});const d=await r.json();if(!r.ok)throw Error('Collector API HTTP '+r.status);return d;}
            const plan=await call('plan');if(plan.skipped){log(JSON.stringify(plan));return plan;}if(!Array.isArray(plan.clubs))throw Error('Invalid collection plan');
-           const tasks=plan.clubs.flatMap(c=>c.modes.map(mode=>({clubId:c.id,mode}))),errors=[];let cursor=0,stopped=false,nextStart=Date.now(),complete=0,observations=0;
+           const tasks=plan.clubs.flatMap(c=>c.modes.map(mode=>({clubId:c.id,mode}))),errors=[];let cursor=0,stopped=false,nextStart=Date.now(),complete=0,observations=0,failures=0;
            async function worker(){while(!stopped){const task=tasks[cursor++];if(!task)return;const slot=Math.max(Date.now(),nextStart);nextStart=slot+1200;await sleep(Math.max(0,slot-Date.now()));if(stopped)return;
-            try{const source='https://proclubs.ea.com/api/nhl/clubs/matches?'+new URLSearchParams({matchType:TYPES[task.mode],platform:'common-gen5',clubIds:task.clubId});const r=await fetcher(source,{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1 (+https://svensk-ehockey-ecl-api-labb.theswahn.chatgpt.site)'},redirect:'manual',signal:AbortSignal.timeout(20000)});
-             if(!r.ok){errors.push({...task,httpStatus:r.status});if([401,403,429].includes(r.status))stopped=true;continue;}
-             const matches=await r.json();if(!Array.isArray(matches)||matches.length>5)throw Error('Unexpected EA match format');const result=await call('collect',{...task,matches});observations+=result.observations||0;complete++;log(JSON.stringify({clubId:task.clubId,mode:task.mode,complete,total:tasks.length,observations:result.observations}));
-            }catch(e){errors.push({...task,error:e.message});if(/Collector API HTTP (401|403|409)/.test(e.message))stopped=true;}
+            try{const source='https://proclubs.ea.com/api/nhl/clubs/matches?'+new URLSearchParams({matchType:TYPES[task.mode],platform:'common-gen5',clubIds:task.clubId});const r=await fetcher(source,{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1'},redirect:'manual',signal:AbortSignal.timeout(20000)});
+             if(!r.ok){log(JSON.stringify({...task,httpStatus:r.status}));errors.push({...task,httpStatus:r.status});if(++failures>=5)stopped=true;if([401,403,429].includes(r.status))stopped=true;continue;}
+             const matches=await r.json();if(!Array.isArray(matches)||matches.length>5)throw Error('Unexpected EA match format');const result=await call('collect',{...task,matches});observations+=result.observations||0;complete++;failures=0;log(JSON.stringify({clubId:task.clubId,mode:task.mode,complete,total:tasks.length,observations:result.observations}));
+            }catch(e){log(JSON.stringify({...task,error:e.message}));errors.push({...task,error:e.message});if(++failures>=5)stopped=true;if(/Collector API HTTP (401|403|409)/.test(e.message))stopped=true;}
            }}
            await Promise.all([worker(),worker()]);const result=await call('finish',{errors});log(JSON.stringify({state:result.state,requests:complete,total:tasks.length,observations,errors:errors.length,stopped}));if(errors.length)throw Error('EA collection completed with '+errors.length+' errors');return result;
           }
