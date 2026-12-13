@@ -40,3 +40,4 @@ jobs:
           }
           if(process.env.GITHUB_ACTIONS==='true')await collect();
           JS
+# Main-only OIDC ingestion verified after diagnostic lease cleanup.
