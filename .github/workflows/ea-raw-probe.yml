@@ -1,24 +1,23 @@
-name: EA raw API connectivity test
+name: EA incomplete observation diagnosis
 on:
   push:
     branches: [codex/ea-raw-ot-probe-20261213]
-  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: Read public EA raw API with native Node fetch
+      - name: Inspect bounded public raw response shapes
         shell: bash
         run: |
           node --input-type=module <<'JS'
-          const source='https://proclubs.ea.com/api/nhl/clubs/matches?matchType=gameType5&platform=common-gen5&clubIds=1679';
-          const r=await fetch(source,{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1'},redirect:'manual',signal:AbortSignal.timeout(20000)});
-          console.log(JSON.stringify({httpStatus:r.status,source}));
-          if(!r.ok)process.exit(1);
-          const data=await r.json();
-          if(!Array.isArray(data))throw Error('Unexpected EA format');
-          console.log(JSON.stringify({matches:data.map(m=>({id:m.matchId,clubs:Object.fromEntries(Object.entries(m.clubs||{}).map(([id,c])=>[id,{result:c.result,goals:c.goals}]))}))}));
+          for(const id of ['21586','275','12415','21827','13277']){
+           const r=await fetch('https://proclubs.ea.com/api/nhl/clubs/matches?'+new URLSearchParams({matchType:'club_private',platform:'common-gen5',clubIds:id}),{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1'},redirect:'manual',signal:AbortSignal.timeout(20000)});
+           if([401,403,429].includes(r.status))throw Error('EA access denied '+r.status);
+           if(!r.ok)throw Error('EA HTTP '+r.status);
+           const raw=await r.json();console.log(JSON.stringify({clubId:id,matches:raw.map(m=>({matchId:m.matchId,timestamp:m.timestamp,clubs:Object.fromEntries(Object.entries(m.clubs||{}).map(([k,c])=>[k,{goals:c.goals,score:c.score,result:c.result,players:!!m.players?.[k]}]))}))}));
+           await new Promise(r=>setTimeout(r,1200));
+          }
           JS
