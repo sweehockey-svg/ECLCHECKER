@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 300
     steps:
       - name: Fetch and preserve original EA NHL match data
         shell: bash
@@ -38,7 +38,13 @@ jobs:
            }}
            await Promise.all([worker(),worker()]);const result=await call('finish',{errors});log(JSON.stringify({state:result.state,requests:complete,total:tasks.length,observations,errors:errors.length,stopped}));if(errors.length)throw Error('EA collection completed with '+errors.length+' errors');return result;
           }
-          if(process.env.GITHUB_ACTIONS==='true')await collect();
+          // Keep a hosted runner alive through the evening. GitHub may delay cron events;
+          // once started, subsequent passes no longer depend on another scheduled event.
+          export async function collectEvening({env=process.env,now=()=>Date.now(),sleep=ms=>new Promise(r=>setTimeout(r,ms)),run=()=>collect({env})}={}){
+           if(env.GITHUB_EVENT_NAME==='schedule'&&!eveningWindow(new Date(now())))return {skipped:true};
+           let result;
+           do{const started=now();result=await run();if(result?.skipped)return result;if(!eveningWindow(new Date(now())))break;const next=started+900000;await sleep(Math.max(0,next-now()));}while(eveningWindow(new Date(now())));
+           return result;
+          }
+          if(process.env.GITHUB_ACTIONS==='true')await collectEvening();
           JS
-# Automatic completion checks: preserve EA originals for pending results and OT.
-# Scheduled collection remains enabled every quarter-hour during Swedish evenings.
