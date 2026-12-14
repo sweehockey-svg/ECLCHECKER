@@ -21,6 +21,26 @@ jobs:
         shell: bash
         run: |
           node --input-type=module <<'JS'
+          const rosterTag=x=>String(x||'').normalize('NFKC').toLowerCase().trim();
+          export function rosterTargets(settings,saved,now=Date.now(),uuid=()=>crypto.randomUUID()){
+           const targets=[];for(const row of settings){const s=JSON.parse(row.value),id=s.competition?.id||(row.key==='settings'?'ecl-winter-27-elite':row.key.slice(2,-9));if(s.competition?.deletedAt||s.competition?.syncEnabled===false)continue;const batchId=uuid();
+            for(const t of s.teams||[]){if(!s.active?.includes(t.eaId)||!/^\d+$/.test(t.sgId||''))continue;const old=saved.find(r=>r.tournament_id===id&&r.ea_club_id===t.eaId&&r.sports_gamer_team_id===t.sgId);if(!old||!/^\d+$/.test(old.league_id)||now-new Date(old.observed_at).getTime()<3600000)continue;targets.push({tournamentId:id,clubId:t.eaId,sgTeamId:t.sgId,leagueId:old.league_id,batchId});}
+           }return targets;
+          }
+          export function rosterPage(html){
+           const match=html.match(/data-page="([^"]+)"/);if(!match)throw Error('SportsGamer roster data is missing');
+           const props=JSON.parse(match[1].replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/&#039;/g,"'")).props;
+           return {team:props.team,roster:props.roster};
+          }
+          export function normalizeRoster(data,previous,target,observedAt){
+           if(String(data.team?.teamID)!==target.sgTeamId||String(data.team?.leagueID)!==target.leagueId||!Array.isArray(data.roster)||!data.roster.length||data.roster.length>100)throw Error('Wrong or incomplete registered roster');
+           const old=[...previous.roster||[],...previous.formerRoster||[]];
+           const roster=data.roster.map(p=>{if(!Number.isInteger(p.playerID)||p.playerID<=0||typeof p.name!=='string'||!p.name.trim())throw Error('Invalid registered player');const prior=old.find(x=>x.sgId===String(p.playerID));return {sgId:String(p.playerID),tag:p.name.trim(),firstName:p.firstName||'',lastName:p.lastName||'',country:p.country||null,number:Number.isInteger(p.playerNumber)?p.playerNumber:null,positionId:p.positionID??null,captain:p.isCaptain===true,assistant:p.isAC===true,photoUrl:p.photoUrl||p.playerImage||prior?.photoUrl||null,aliases:[...new Set([prior?.tag,...prior?.aliases||[]].filter(a=>typeof a==='string'&&rosterTag(a)&&rosterTag(a)!==rosterTag(p.name)))]};});
+           if(new Set(roster.map(p=>p.sgId)).size!==roster.length||new Set(roster.map(p=>rosterTag(p.tag))).size!==roster.length)throw Error('Duplicate registered player');
+           const formerRoster=[...new Map(old.filter(p=>!roster.some(n=>n.sgId===p.sgId)).map(p=>[p.sgId,p])).values()];
+           return {team:{abbreviation:data.team.teamAbbreviation||'',logo:data.team.teamLogo||null,country:data.team.country||null,color:data.team.primaryColor||null},roster,formerRoster,meta:{source:'sportsgamer-current-roster',leagueId:target.leagueId,sgTeamId:target.sgTeamId,teamName:data.team.teamName,sourceUrl:'https://sportsgamer.gg/leagues/'+target.leagueId+'/teamsnew/'+target.sgTeamId,observedAt,batchId:target.batchId,verified:true,historicalEligibilityVerified:false}};
+          }
+          
           export function eveningWindow(now=new Date()){const h=Number(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Stockholm',hour:'2-digit',hourCycle:'h23'}).format(now));return h>=20&&h<24;}
           export const TYPES={'private-games':'club_private','online-seasons':'gameType5','club-finals':'gameType10'};
           export async function collect({env=process.env,fetcher=fetch,sleep=ms=>new Promise(r=>setTimeout(r,ms)),log=console.log}={}){
@@ -29,6 +49,12 @@ jobs:
            async function auth(){if(token&&Date.now()<tokenUntil)return token;if(!authPromise)authPromise=(async()=>{if(!env.ACTIONS_ID_TOKEN_REQUEST_URL||!env.ACTIONS_ID_TOKEN_REQUEST_TOKEN)throw Error('GitHub OIDC is not configured');const u=new URL(env.ACTIONS_ID_TOKEN_REQUEST_URL);u.searchParams.set('audience','svensk-ehockey-ea-lab');const r=await fetcher(u,{headers:{Authorization:'Bearer '+env.ACTIONS_ID_TOKEN_REQUEST_TOKEN},signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error('OIDC token unavailable');const d=await r.json();if(!d.value)throw Error('OIDC token missing');token=d.value;tokenUntil=Date.now()+180000;return token;})().finally(()=>authPromise=null);return authPromise;}
            async function call(op,body){const r=await fetcher(endpoint+'?forceFunctionRegion=eu-central-1&op='+op,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+await auth(),'Content-Type':'application/json','x-region':'eu-central-1'},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(60000)});const d=await r.json();if(!r.ok)throw Error('Collector API HTTP '+r.status);return d;}
            const plan=await call('plan');if(plan.skipped){log(JSON.stringify(plan));return plan;}if(!Array.isArray(plan.clubs))throw Error('Invalid collection plan');
+           const rosterErrors=[];let rosterFailures=0;
+           for(const target of plan.rosters||[]){
+            try{const source='https://sportsgamer.gg/leagues/'+target.leagueId+'/teamsnew/'+target.sgTeamId,r=await fetcher(source,{redirect:'manual',signal:AbortSignal.timeout(30000)});if(!r.ok){rosterErrors.push({clubId:target.clubId,httpStatus:r.status});if([401,403,429].includes(r.status)||++rosterFailures>=5)break;continue;}const data=rosterPage(await r.text());await call('roster',{tournamentId:target.tournamentId,clubId:target.clubId,data});rosterFailures=0;log(JSON.stringify({roster:target.clubId,tournament:target.tournamentId,updated:true}));}
+            catch(e){rosterErrors.push({clubId:target.clubId,error:e.message});if(++rosterFailures>=5||/Collector API HTTP (401|403|409)/.test(e.message))break;}
+            await sleep(1200);
+           }
            const tasks=plan.clubs.flatMap(c=>c.modes.map(mode=>({clubId:c.id,mode}))),errors=[];let cursor=0,stopped=false,nextStart=Date.now(),complete=0,observations=0,failures=0;
            async function worker(){while(!stopped){const task=tasks[cursor++];if(!task)return;const slot=Math.max(Date.now(),nextStart);nextStart=slot+1200;await sleep(Math.max(0,slot-Date.now()));if(stopped)return;
             try{const source='https://proclubs.ea.com/api/nhl/clubs/matches?'+new URLSearchParams({matchType:TYPES[task.mode],platform:'common-gen5',clubIds:task.clubId});const r=await fetcher(source,{headers:{Accept:'application/json','User-Agent':'Svensk-eHockey-Test/0.1'},redirect:'manual',signal:AbortSignal.timeout(20000)});
@@ -36,7 +62,7 @@ jobs:
              const matches=await r.json();if(!Array.isArray(matches)||matches.length>5)throw Error('Unexpected EA match format');const result=await call('collect',{...task,matches});observations+=result.observations||0;complete++;failures=0;log(JSON.stringify({clubId:task.clubId,mode:task.mode,complete,total:tasks.length,observations:result.observations}));
             }catch(e){log(JSON.stringify({...task,error:e.message}));errors.push({...task,error:e.message});if(++failures>=5)stopped=true;if(/Collector API HTTP (401|403|409)/.test(e.message))stopped=true;}
            }}
-           await Promise.all([worker(),worker()]);const result=await call('finish',{errors});log(JSON.stringify({state:result.state,requests:complete,total:tasks.length,observations,errors:errors.length,stopped}));if(errors.length)throw Error('EA collection completed with '+errors.length+' errors');return result;
+           await Promise.all([worker(),worker()]);const result=await call('finish',{errors,rosterErrors});log(JSON.stringify({state:result.state,requests:complete,total:tasks.length,observations,errors:errors.length,stopped}));if(errors.length)throw Error('EA collection completed with '+errors.length+' errors');return result;
           }
           // Keep a hosted runner alive through the evening. GitHub may delay cron events;
           // once started, subsequent passes no longer depend on another scheduled event.
@@ -48,3 +74,4 @@ jobs:
           }
           if(process.env.GITHUB_ACTIONS==='true')await collectEvening();
           JS
+
