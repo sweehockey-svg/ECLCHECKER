@@ -23,8 +23,8 @@ jobs:
           node --input-type=module <<'JS'
           const rosterTag=x=>String(x||'').normalize('NFKC').toLowerCase().trim();
           export function rosterTargets(settings,saved,now=Date.now(),uuid=()=>crypto.randomUUID()){
-           const targets=[];for(const row of settings){const s=JSON.parse(row.value),id=s.competition?.id||(row.key==='settings'?'ecl-winter-27-elite':row.key.slice(2,-9));if(s.competition?.deletedAt||s.competition?.syncEnabled===false)continue;const batchId=uuid();
-            for(const t of s.teams||[]){if(!s.active?.includes(t.eaId)||!/^\d+$/.test(t.sgId||''))continue;const old=saved.find(r=>r.tournament_id===id&&r.ea_club_id===t.eaId&&r.sports_gamer_team_id===t.sgId);if(!old||!/^\d+$/.test(old.league_id)||now-new Date(old.observed_at).getTime()<3600000)continue;targets.push({tournamentId:id,clubId:t.eaId,sgTeamId:t.sgId,leagueId:old.league_id,batchId});}
+           const targets=[];for(const row of settings){const s=JSON.parse(row.value),id=s.competition?.id||(row.key==='settings'?'ecl-winter-27-elite':row.key.slice(2,-9));if(s.competition?.deletedAt||s.competition?.syncEnabled===false)continue;
+            for(const t of s.teams||[]){if(!s.active?.includes(t.eaId)||!/^\d+$/.test(t.sgId||''))continue;const old=saved.find(r=>r.tournament_id===id&&r.ea_club_id===t.eaId&&r.sports_gamer_team_id===t.sgId);if(!old||!/^\d+$/.test(old.league_id)||now-new Date(old.observed_at).getTime()<3600000)continue;targets.push({tournamentId:id,clubId:t.eaId,sgTeamId:t.sgId,leagueId:old.league_id,batchId:uuid()});}
            }return targets;
           }
           export function rosterPage(html){
