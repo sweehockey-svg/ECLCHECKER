@@ -43,3 +43,4 @@ jobs:
           const {runController}=await import('./runtime/cloud-collector/window-controller.mjs');
           await runController({verifyOnly:process.env.VERIFY_CONTROLLER==='true',verifyLive:process.env.VERIFY_LIVE_COLLECTION==='true'});
           JS
+# Production collection verified; verify-only publication check does not fetch EA.
