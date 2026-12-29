@@ -1,0 +1,2616 @@
+{
+  "format": "seh-ea-emergency-run-v1",
+  "source": "EA only",
+  "startedAt": "2026-12-29T00:54:45.554Z",
+  "startedClubs": 248,
+  "uniqueClubs": 164,
+  "completed": [
+    {
+      "clubId": "29",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:45.555Z"
+    },
+    {
+      "clubId": "30",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:47.585Z"
+    },
+    {
+      "clubId": "108",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:48.917Z"
+    },
+    {
+      "clubId": "201",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:52.321Z"
+    },
+    {
+      "clubId": "201",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 3,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:56.393Z"
+    },
+    {
+      "clubId": "211",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:54:59.082Z"
+    },
+    {
+      "clubId": "252",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:01.874Z"
+    },
+    {
+      "clubId": "270",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:04.914Z"
+    },
+    {
+      "clubId": "275",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:07.904Z"
+    },
+    {
+      "clubId": "281",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:10.783Z"
+    },
+    {
+      "clubId": "300",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:13.961Z"
+    },
+    {
+      "clubId": "349",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:16.457Z"
+    },
+    {
+      "clubId": "394",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:19.659Z"
+    },
+    {
+      "clubId": "394",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:21.878Z"
+    },
+    {
+      "clubId": "477",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:25.380Z"
+    },
+    {
+      "clubId": "477",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:28.136Z"
+    },
+    {
+      "clubId": "504",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:31.349Z"
+    },
+    {
+      "clubId": "515",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:33.615Z"
+    },
+    {
+      "clubId": "524",
+      "mode": "private-games",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:36.503Z"
+    },
+    {
+      "clubId": "524",
+      "mode": "online-seasons",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:40.145Z"
+    },
+    {
+      "clubId": "524",
+      "mode": "club-finals",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:42.237Z"
+    },
+    {
+      "clubId": "525",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:45.380Z"
+    },
+    {
+      "clubId": "628",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:46.859Z"
+    },
+    {
+      "clubId": "659",
+      "mode": "private-games",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:49.208Z"
+    },
+    {
+      "clubId": "659",
+      "mode": "online-seasons",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:52.014Z"
+    },
+    {
+      "clubId": "659",
+      "mode": "club-finals",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:55.363Z"
+    },
+    {
+      "clubId": "674",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:57.119Z"
+    },
+    {
+      "clubId": "752",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:55:59.690Z"
+    },
+    {
+      "clubId": "839",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:01.035Z"
+    },
+    {
+      "clubId": "864",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:03.098Z"
+    },
+    {
+      "clubId": "864",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:05.815Z"
+    },
+    {
+      "clubId": "946",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:07.368Z"
+    },
+    {
+      "clubId": "946",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:09.482Z"
+    },
+    {
+      "clubId": "946",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:12.365Z"
+    },
+    {
+      "clubId": "964",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:15.532Z"
+    },
+    {
+      "clubId": "989",
+      "mode": "private-games",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:18.975Z"
+    },
+    {
+      "clubId": "989",
+      "mode": "online-seasons",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:21.407Z"
+    },
+    {
+      "clubId": "989",
+      "mode": "club-finals",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:23.995Z"
+    },
+    {
+      "clubId": "998",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:26.150Z"
+    },
+    {
+      "clubId": "998",
+      "mode": "online-seasons",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:29.174Z"
+    },
+    {
+      "clubId": "998",
+      "mode": "club-finals",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 1,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:32.747Z"
+    },
+    {
+      "clubId": "1117",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:34.643Z"
+    },
+    {
+      "clubId": "1177",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:37.167Z"
+    },
+    {
+      "clubId": "1177",
+      "mode": "online-seasons",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:39.646Z"
+    },
+    {
+      "clubId": "1177",
+      "mode": "club-finals",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 3,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:42.289Z"
+    },
+    {
+      "clubId": "1209",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:45.243Z"
+    },
+    {
+      "clubId": "1257",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:47.416Z"
+    },
+    {
+      "clubId": "1267",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:49.763Z"
+    },
+    {
+      "clubId": "1365",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:53.307Z"
+    },
+    {
+      "clubId": "1421",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:54.720Z"
+    },
+    {
+      "clubId": "1471",
+      "mode": "private-games",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:56:58.371Z"
+    },
+    {
+      "clubId": "1471",
+      "mode": "online-seasons",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:00.706Z"
+    },
+    {
+      "clubId": "1471",
+      "mode": "club-finals",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:04.269Z"
+    },
+    {
+      "clubId": "1482",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:06.680Z"
+    },
+    {
+      "clubId": "1529",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:08.966Z"
+    },
+    {
+      "clubId": "1616",
+      "mode": "private-games",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:11.204Z"
+    },
+    {
+      "clubId": "1616",
+      "mode": "club-finals",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:14.352Z"
+    },
+    {
+      "clubId": "1616",
+      "mode": "online-seasons",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 2,
+      "observedAt": "2026-12-29T00:57:17.973Z"
+    },
+    {
+      "clubId": "1679",
+      "mode": "private-games",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:21.579Z"
+    },
+    {
+      "clubId": "1679",
+      "mode": "online-seasons",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:24.004Z"
+    },
+    {
+      "clubId": "1679",
+      "mode": "club-finals",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:26.741Z"
+    },
+    {
+      "clubId": "1741",
+      "mode": "private-games",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:29.916Z"
+    },
+    {
+      "clubId": "1741",
+      "mode": "club-finals",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:33.078Z"
+    },
+    {
+      "clubId": "1741",
+      "mode": "online-seasons",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:35.190Z"
+    },
+    {
+      "clubId": "1808",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:37.933Z"
+    },
+    {
+      "clubId": "1926",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:41.311Z"
+    },
+    {
+      "clubId": "1991",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:44.270Z"
+    },
+    {
+      "clubId": "1997",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:47.058Z"
+    },
+    {
+      "clubId": "2034",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:50.095Z"
+    },
+    {
+      "clubId": "2034",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:52.931Z"
+    },
+    {
+      "clubId": "2109",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:56.069Z"
+    },
+    {
+      "clubId": "2136",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:57:57.573Z"
+    },
+    {
+      "clubId": "2387",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:00.943Z"
+    },
+    {
+      "clubId": "2403",
+      "mode": "private-games",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:03.459Z"
+    },
+    {
+      "clubId": "2403",
+      "mode": "online-seasons",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:06.350Z"
+    },
+    {
+      "clubId": "2403",
+      "mode": "club-finals",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:09.023Z"
+    },
+    {
+      "clubId": "2425",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:12.323Z"
+    },
+    {
+      "clubId": "2647",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:15.812Z"
+    },
+    {
+      "clubId": "2711",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:18.464Z"
+    },
+    {
+      "clubId": "2711",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:22.611Z"
+    },
+    {
+      "clubId": "2711",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:25.264Z"
+    },
+    {
+      "clubId": "2838",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:27.891Z"
+    },
+    {
+      "clubId": "2838",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 4,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:30.348Z"
+    },
+    {
+      "clubId": "3002",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:32.593Z"
+    },
+    {
+      "clubId": "3002",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:34.006Z"
+    },
+    {
+      "clubId": "3002",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:35.326Z"
+    },
+    {
+      "clubId": "3112",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:38.498Z"
+    },
+    {
+      "clubId": "3112",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:40.975Z"
+    },
+    {
+      "clubId": "3229",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:42.524Z"
+    },
+    {
+      "clubId": "3229",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:45.178Z"
+    },
+    {
+      "clubId": "3477",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:46.744Z"
+    },
+    {
+      "clubId": "3477",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:49.668Z"
+    },
+    {
+      "clubId": "3556",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:51.219Z"
+    },
+    {
+      "clubId": "3637",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:55.140Z"
+    },
+    {
+      "clubId": "3682",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:58.233Z"
+    },
+    {
+      "clubId": "3682",
+      "mode": "online-seasons",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:58:59.591Z"
+    },
+    {
+      "clubId": "3682",
+      "mode": "club-finals",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:01.097Z"
+    },
+    {
+      "clubId": "3715",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:02.429Z",
+      "requiresReview": true
+    },
+    {
+      "clubId": "3715",
+      "mode": "online-seasons",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:05.302Z"
+    },
+    {
+      "clubId": "3715",
+      "mode": "club-finals",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:07.868Z"
+    },
+    {
+      "clubId": "3870",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:09.338Z"
+    },
+    {
+      "clubId": "3993",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:11.631Z"
+    },
+    {
+      "clubId": "3993",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:14.735Z"
+    },
+    {
+      "clubId": "3995",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 1,
+      "observedAt": "2026-12-29T00:59:16.238Z"
+    },
+    {
+      "clubId": "4083",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:18.409Z"
+    },
+    {
+      "clubId": "4455",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:21.025Z"
+    },
+    {
+      "clubId": "4714",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:23.315Z"
+    },
+    {
+      "clubId": "4714",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:26.231Z"
+    },
+    {
+      "clubId": "5006",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:27.841Z"
+    },
+    {
+      "clubId": "5197",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:30.833Z"
+    },
+    {
+      "clubId": "5221",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:33.049Z"
+    },
+    {
+      "clubId": "5275",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 1,
+      "observedAt": "2026-12-29T00:59:36.403Z"
+    },
+    {
+      "clubId": "5297",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:37.745Z"
+    },
+    {
+      "clubId": "5297",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:39.109Z"
+    },
+    {
+      "clubId": "5297",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:40.442Z"
+    },
+    {
+      "clubId": "5348",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:41.787Z"
+    },
+    {
+      "clubId": "5566",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:44.362Z"
+    },
+    {
+      "clubId": "5783",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:46.990Z"
+    },
+    {
+      "clubId": "5906",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:49.594Z"
+    },
+    {
+      "clubId": "6086",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:52.199Z"
+    },
+    {
+      "clubId": "6142",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:54.591Z"
+    },
+    {
+      "clubId": "6142",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:57.589Z"
+    },
+    {
+      "clubId": "6551",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T00:59:59.113Z"
+    },
+    {
+      "clubId": "7269",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:02.217Z"
+    },
+    {
+      "clubId": "7313",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:04.388Z"
+    },
+    {
+      "clubId": "7313",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:07.838Z"
+    },
+    {
+      "clubId": "7678",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:09.336Z"
+    },
+    {
+      "clubId": "7823",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:12.720Z"
+    },
+    {
+      "clubId": "7836",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:15.618Z"
+    },
+    {
+      "clubId": "8378",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:17.325Z"
+    },
+    {
+      "clubId": "10352",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:19.476Z"
+    },
+    {
+      "clubId": "12289",
+      "mode": "private-games",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:20.842Z"
+    },
+    {
+      "clubId": "12289",
+      "mode": "online-seasons",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:22.411Z"
+    },
+    {
+      "clubId": "12289",
+      "mode": "club-finals",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:23.908Z"
+    },
+    {
+      "clubId": "12415",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:25.508Z"
+    },
+    {
+      "clubId": "12500",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:28.962Z"
+    },
+    {
+      "clubId": "12591",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:31.830Z"
+    },
+    {
+      "clubId": "12591",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:33.797Z"
+    },
+    {
+      "clubId": "13277",
+      "mode": "private-games",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:36.769Z"
+    },
+    {
+      "clubId": "13277",
+      "mode": "online-seasons",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:39.155Z"
+    },
+    {
+      "clubId": "13277",
+      "mode": "club-finals",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:42.304Z"
+    },
+    {
+      "clubId": "13333",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:44.977Z"
+    },
+    {
+      "clubId": "14045",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:47.471Z"
+    },
+    {
+      "clubId": "14045",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:51.638Z"
+    },
+    {
+      "clubId": "14045",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:55.421Z"
+    },
+    {
+      "clubId": "14131",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:56.935Z"
+    },
+    {
+      "clubId": "14131",
+      "mode": "online-seasons",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:00:59.170Z"
+    },
+    {
+      "clubId": "14131",
+      "mode": "club-finals",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:02.596Z"
+    },
+    {
+      "clubId": "16146",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:04.103Z"
+    },
+    {
+      "clubId": "16249",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:06.598Z"
+    },
+    {
+      "clubId": "16372",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:10.360Z"
+    },
+    {
+      "clubId": "16534",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:13.764Z"
+    },
+    {
+      "clubId": "16684",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:16.622Z"
+    },
+    {
+      "clubId": "16751",
+      "mode": "private-games",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:18.586Z"
+    },
+    {
+      "clubId": "16751",
+      "mode": "club-finals",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 1,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:22.405Z"
+    },
+    {
+      "clubId": "16751",
+      "mode": "online-seasons",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:24.374Z"
+    },
+    {
+      "clubId": "16994",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:28.234Z"
+    },
+    {
+      "clubId": "16994",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:30.960Z"
+    },
+    {
+      "clubId": "17505",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:32.778Z"
+    },
+    {
+      "clubId": "19108",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:36.681Z"
+    },
+    {
+      "clubId": "19108",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:39.283Z"
+    },
+    {
+      "clubId": "19243",
+      "mode": "private-games",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:40.802Z",
+      "requiresReview": true
+    },
+    {
+      "clubId": "19243",
+      "mode": "online-seasons",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:43.226Z"
+    },
+    {
+      "clubId": "19243",
+      "mode": "club-finals",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:45.732Z"
+    },
+    {
+      "clubId": "19354",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:49.654Z"
+    },
+    {
+      "clubId": "20615",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:51.970Z"
+    },
+    {
+      "clubId": "21586",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:54.656Z"
+    },
+    {
+      "clubId": "21622",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:01:57.232Z"
+    },
+    {
+      "clubId": "21827",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:00.761Z"
+    },
+    {
+      "clubId": "23237",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:03.247Z"
+    },
+    {
+      "clubId": "23406",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:06.270Z"
+    },
+    {
+      "clubId": "23406",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 3,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:09.118Z"
+    },
+    {
+      "clubId": "24411",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:11.341Z"
+    },
+    {
+      "clubId": "24431",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:14.137Z"
+    },
+    {
+      "clubId": "25294",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:19.989Z"
+    },
+    {
+      "clubId": "25330",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:23.782Z"
+    },
+    {
+      "clubId": "25330",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:25.189Z"
+    },
+    {
+      "clubId": "25425",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:26.477Z"
+    },
+    {
+      "clubId": "25995",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:29.856Z"
+    },
+    {
+      "clubId": "26372",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:32.435Z"
+    },
+    {
+      "clubId": "26526",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:37.132Z"
+    },
+    {
+      "clubId": "27455",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:40.240Z"
+    },
+    {
+      "clubId": "29948",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:43.376Z"
+    },
+    {
+      "clubId": "31915",
+      "mode": "private-games",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:46.687Z"
+    },
+    {
+      "clubId": "31915",
+      "mode": "online-seasons",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:49.519Z"
+    },
+    {
+      "clubId": "31915",
+      "mode": "club-finals",
+      "divisions": [
+        "elite",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:52.329Z"
+    },
+    {
+      "clubId": "32346",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:53.853Z"
+    },
+    {
+      "clubId": "32346",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:02:58.234Z"
+    },
+    {
+      "clubId": "32346",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 2,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:01.194Z"
+    },
+    {
+      "clubId": "33939",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:03.632Z"
+    },
+    {
+      "clubId": "35212",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:06.428Z"
+    },
+    {
+      "clubId": "35212",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:09.268Z"
+    },
+    {
+      "clubId": "35315",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:10.756Z"
+    },
+    {
+      "clubId": "35342",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:13.461Z"
+    },
+    {
+      "clubId": "35445",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:16.293Z"
+    },
+    {
+      "clubId": "36525",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:18.558Z"
+    },
+    {
+      "clubId": "37708",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:21.578Z"
+    },
+    {
+      "clubId": "38594",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:25.260Z"
+    },
+    {
+      "clubId": "38704",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:27.588Z"
+    },
+    {
+      "clubId": "38782",
+      "mode": "private-games",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:29.720Z"
+    },
+    {
+      "clubId": "38782",
+      "mode": "online-seasons",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:32.144Z"
+    },
+    {
+      "clubId": "38782",
+      "mode": "club-finals",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:33.489Z"
+    },
+    {
+      "clubId": "39844",
+      "mode": "private-games",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:36.163Z"
+    },
+    {
+      "clubId": "39844",
+      "mode": "club-finals",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 1,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:38.746Z"
+    },
+    {
+      "clubId": "39844",
+      "mode": "online-seasons",
+      "divisions": [
+        "pro",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:40.683Z"
+    },
+    {
+      "clubId": "39928",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:44.543Z"
+    },
+    {
+      "clubId": "42133",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:47.402Z"
+    },
+    {
+      "clubId": "42345",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:48.779Z"
+    },
+    {
+      "clubId": "44891",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:51.131Z"
+    },
+    {
+      "clubId": "44891",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:54.956Z"
+    },
+    {
+      "clubId": "47595",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:56.521Z"
+    },
+    {
+      "clubId": "48100",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:03:59.309Z"
+    },
+    {
+      "clubId": "48100",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:02.852Z"
+    },
+    {
+      "clubId": "49408",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:04.878Z"
+    },
+    {
+      "clubId": "49408",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:07.901Z"
+    },
+    {
+      "clubId": "51903",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:09.797Z"
+    },
+    {
+      "clubId": "56507",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:13.098Z"
+    },
+    {
+      "clubId": "61903",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:14.497Z"
+    },
+    {
+      "clubId": "61903",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:17.469Z"
+    },
+    {
+      "clubId": "63994",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:20.125Z"
+    },
+    {
+      "clubId": "63994",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:23.780Z"
+    },
+    {
+      "clubId": "64626",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:25.959Z"
+    },
+    {
+      "clubId": "65940",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:28.742Z",
+      "requiresReview": true
+    },
+    {
+      "clubId": "67311",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 4,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:30.543Z"
+    },
+    {
+      "clubId": "70619",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:32.593Z"
+    },
+    {
+      "clubId": "71358",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:33.885Z"
+    },
+    {
+      "clubId": "72560",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:36.886Z"
+    },
+    {
+      "clubId": "72964",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:39.490Z"
+    },
+    {
+      "clubId": "72964",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:42.107Z"
+    },
+    {
+      "clubId": "72990",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:43.629Z"
+    },
+    {
+      "clubId": "72990",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:48.456Z"
+    },
+    {
+      "clubId": "72992",
+      "mode": "private-games",
+      "divisions": [
+        "elite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:49.947Z"
+    },
+    {
+      "clubId": "73918",
+      "mode": "private-games",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 3,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:52.744Z"
+    },
+    {
+      "clubId": "73918",
+      "mode": "online-seasons",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:54.619Z"
+    },
+    {
+      "clubId": "73918",
+      "mode": "club-finals",
+      "divisions": [
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:57.808Z"
+    },
+    {
+      "clubId": "75509",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:04:59.298Z"
+    },
+    {
+      "clubId": "75509",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:01.967Z"
+    },
+    {
+      "clubId": "76668",
+      "mode": "private-games",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:03.585Z"
+    },
+    {
+      "clubId": "76668",
+      "mode": "online-seasons",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:06.579Z"
+    },
+    {
+      "clubId": "76668",
+      "mode": "club-finals",
+      "divisions": [
+        "core",
+        "sec"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:10.254Z"
+    },
+    {
+      "clubId": "76687",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:11.768Z"
+    },
+    {
+      "clubId": "76703",
+      "mode": "private-games",
+      "divisions": [
+        "core"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:14.486Z"
+    },
+    {
+      "clubId": "78101",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:17.090Z"
+    },
+    {
+      "clubId": "78712",
+      "mode": "private-games",
+      "divisions": [
+        "lite"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:19.828Z"
+    },
+    {
+      "clubId": "78741",
+      "mode": "private-games",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:22.109Z"
+    },
+    {
+      "clubId": "78741",
+      "mode": "club-finals",
+      "divisions": [
+        "pro"
+      ],
+      "matches": 0,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:24.021Z"
+    },
+    {
+      "clubId": "79230",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:25.516Z",
+      "requiresReview": true
+    },
+    {
+      "clubId": "80029",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "matches": 5,
+      "added": 0,
+      "observedAt": "2026-12-29T01:05:28.174Z"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "clubId": "3715",
+      "mode": "private-games",
+      "divisions": [
+        "lite",
+        "sec"
+      ],
+      "reason": "EA response preserved separately; match identity/shape requires review",
+      "matches": 5
+    },
+    {
+      "clubId": "19243",
+      "mode": "private-games",
+      "divisions": [
+        "neo",
+        "sec"
+      ],
+      "reason": "EA response preserved separately; match identity/shape requires review",
+      "matches": 5
+    },
+    {
+      "clubId": "65940",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "reason": "EA response preserved separately; match identity/shape requires review",
+      "matches": 5
+    },
+    {
+      "clubId": "79230",
+      "mode": "private-games",
+      "divisions": [
+        "neo"
+      ],
+      "reason": "EA response preserved separately; match identity/shape requires review",
+      "matches": 5
+    }
+  ],
+  "unprocessed": 0,
+  "stopped": false,
+  "finishedAt": "2026-12-29T01:05:29.491Z",
+  "requestedSlot": "2026-12-29T00:45:00.000Z",
+  "archive": {
+    "path": "raw/2026-12-29/2026-12-29T01-05-29-491Z-52420708578-1.ndjson.gz",
+    "bytes": 5801,
+    "sha256": "04c72d196d6c9bc02595597ff51a20280ee103a9487e00140d4c1c416ed20ca1",
+    "observations": 4
+  }
+}
